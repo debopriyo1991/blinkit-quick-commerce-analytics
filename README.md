@@ -58,3 +58,48 @@ sensitivity analysis.
 | Standardised categories | 5 |
 
 Detailed results: outputs/part_a_results.txt
+
+## Installation and Execution Order
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the following commands from the repository root
+in the specified order:
+
+```bash
+python3 generate_data.py
+python3 code/part_a.py
+python3 code/part_b.py
+python3 code/part_c.py
+```
+
+Part D consists of written deliverables and recorded AI
+assistant interactions and does not require a separate script.
+
+## AI-Help Disclosure
+
+ChatGPT was used to assist with the following parts of
+the project:
+
+- Part A: Data cleaning, KPI calculations, Python code
+  and debugging.
+- Part B: Data aggregation, hypothesis testing,
+  Python code and statistical interpretation.
+- Part C: Regression modelling, multicollinearity,
+  intervention calculations, residual analysis
+  and Python code.
+- Part D: Agent specification, grounding pack,
+  verification framework, chart specifications
+  and executive memo.
+- GitHub repository setup, documentation and
+  validation scripts.
+
+Gemini Free was used for the baseline and guided
+AI assistant runs in Part D.
+
+The code was executed in Google Colab and the analytical
+outputs were reviewed and validated before submission.
